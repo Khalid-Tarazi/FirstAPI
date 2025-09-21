@@ -1,0 +1,34 @@
+@rootURL = http://localhost:5170
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/Books
+Accept: application/json
+
+###
+GET {{rootURL}}/api/Books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/Books
+Content-Type: application/json
+{
+  "title": "C# Unlocked",
+  "author": "Alen",
+  "yearPublished": 2024
+}
+
+###
+PUT {{rootURL}}/api/Books/4
+Content-Type: application/json
+{
+  "id": 4,
+  "title": "Moby-Dick",
+  "author": "Alen",
+  "yearPublished": 1851
+}
+
+###
+DELETE {{rootURL}}/api/Books/3
